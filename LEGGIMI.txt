@@ -1,0 +1,33 @@
+ENDOPocket 1.0 — pronta per Ezkoe/endopocket
+
+Questo archivio contiene i file effettivi dell'app: non occorre installare programmi o compilare codice.
+
+PRIMO PASSAGGIO
+Estrai lo ZIP. Dentro la cartella trovi index.html, gli altri file e le cartelle icons e tests.
+Non caricare lo ZIP come unico file nel repository: GitHub Pages deve ricevere i file estratti.
+
+PUBBLICAZIONE
+Useremo il repository Ezkoe/endopocket già creato. La guida in chat procederà un passaggio alla volta.
+Il sito sarà normalmente https://ezkoe.github.io/endopocket/ dopo l'attivazione di GitHub Pages.
+Per pubblicare, i file devono trovarsi nella radice del repository, con index.html direttamente visibile.
+
+INSTALLAZIONE IPHONE
+Dopo la pubblicazione: apri il sito in Safari, Condividi > Aggiungi alla schermata Home.
+Apri l'app con internet attivo e aspetta «Pronto offline» prima di provarla senza connessione.
+Le istruzioni sono disponibili anche in Impostazioni dentro l'app.
+
+COSA CONTIENE
+50 schede, di cui 5 voci storiche nascoste inizialmente; ricerca istantanea, preferiti, filtro renale,
+tema chiaro/scuro, testo ingrandibile fino al 150%, cache offline e icone iPhone.
+Le fonti ufficiali sono collegate in ogni scheda e raccolte in FONTI.md.
+
+VERIFICA
+33 test di logica/catalogo/service worker e 11 test dell'interfaccia in Safari superati.
+Il service worker è stato testato con cache simulata e file effettivi.
+L'installazione PWA e il funzionamento offline su iPhone reale vanno verificati dopo pubblicazione HTTPS.
+I dettagli e i limiti del collaudo sono in VERIFICA.md.
+
+CONTENUTI CLINICI
+Sintesi per il DM2 nell'adulto, centrate sulla pratica italiana. Verificare il RCP della confezione
+prima della prescrizione. Gli aggiornamenti EMA/AIFA richiedono una nuova versione del catalogo:
+l'app non sincronizza automaticamente le banche dati regolatorie.

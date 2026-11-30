@@ -1,0 +1,3 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+(async()=>{const root=path.resolve(__dirname,'..');const context=vm.createContext({URL,console});for(const file of ['drug-data.js','core.js','tests/run-tests.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file});await Promise.resolve();const results=context.EndoTestResults;for(const r of results)console.log(`${r.pass?'PASS':'FAIL'} ${r.name}${r.error?' — '+r.error:''}`);const sw=await require('./sw-tests.cjs')(root);const all=[...results,...sw];console.log(`${all.filter(r=>r.pass).length}/${all.length} test superati`);if(all.some(r=>!r.pass))process.exitCode=1;})();
